@@ -35,7 +35,7 @@ stages:
       size: 1260
     params:
       params.yaml:
-        train.n_estimators: 100
+        train.n_estimators: 300
     outs:
     - path: models/metrics.json
       hash: md5
